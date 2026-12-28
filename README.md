@@ -36,7 +36,7 @@ Three label strategies, all trained with binary cross-entropy:
 
 ## Results
 
-Mean over 3 seeds. Full table with confidence intervals and seed standard deviations: [`report/summary.md`](report/summary.md).
+Mean over 3 seeds. Full table with confidence intervals and seed standard deviations: [`mhist_results-20261223/summary.md`](mhist_results-20261223/summary.md).
 
 | strategy | calibration | AUC | ECE | NLL | Brier | accuracy |
 |---|---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Mean over 3 seeds. Full table with confidence intervals and seed standard deviat
 | weighted | raw | 0.920 | 0.065 | 0.403 | 0.111 | 0.855 |
 | weighted | temp-scaled | 0.920 | 0.024 | 0.351 | 0.106 | 0.855 |
 
-![Reliability diagrams](report/reliability.png)
+![Reliability diagrams](mhist_results-20261223/reliability.png)
 
 *Reliability diagrams, pooled over seeds. Top: raw. Bottom: temperature-scaled. Bars on the dashed diagonal mean confidence matches accuracy. The ECE in each title is pooled over seeds, so it differs slightly from the per-seed averages in the table.*
 
