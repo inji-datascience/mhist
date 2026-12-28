@@ -1,0 +1,4 @@
+strategy,"spearman(disagreement, model entropy)","error rate, 0 dissenters (n=323)","error rate, 1 dissenters (n=304)","error rate, 2 dissenters (n=186)","error rate, 3 dissenters (n=164)"
+hard,0.374 (p=7.6e-34),0.056,0.111,0.238,0.327
+soft,0.497 (p=4.1e-62),0.047,0.096,0.204,0.315
+weighted,0.394 (p=1.5e-37),0.051,0.101,0.211,0.337
