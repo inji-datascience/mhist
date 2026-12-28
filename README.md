@@ -105,7 +105,7 @@ The MHIST images and annotations are not included; request them from the dataset
 | `train.py` | trains one model (one strategy, one seed) and saves its predictions |
 | `evaluate.py` | metrics, bootstrap intervals, temperature scaling, plots, disagreement analysis |
 | `run_all.sh` | runs the 9 training runs and the evaluation |
-| `report/` | results from the run reported above |
+| `mhist_results-20261223/` | results from the run reported above |
 
 ## References
 
